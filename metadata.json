@@ -1,0 +1,6 @@
+{
+  "name": "ReadPure",
+  "description": "Ad-free, customizable Material You Reddit client with official OAuth sign-in and Shantell Sans typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

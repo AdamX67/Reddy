@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ReadPure</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_shield">Shield</string>
+    <string name="nav_studio">Profile</string>
+</resources>
